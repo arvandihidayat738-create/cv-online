@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CV Riski Amellia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+    }
+    h1 {
+      margin-bottom: 5px;
+    }
+    .contact {
+      color: #555;
+      margin-bottom: 20px;
+    }
+    h2 {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Riski Amellia</h1>
+    <div class="contact">
+      📞 0857-6854-2960<br>
+      📍 Indonesia
+    </div>
+
+    <h2>Tentang Saya</h2>
+    <p>
+      Saya adalah lulusan SMA yang memiliki motivasi tinggi untuk belajar dan bekerja dengan baik.
+      Mampu bekerja secara mandiri maupun dalam tim, bertanggung jawab, dan siap menerima pengalaman kerja baru.
+    </p>
+
+    <h2>Pendidikan</h2>
+    <p><strong>SMA</strong><br>
+    Lulusan Sekolah Menengah Atas</p>
+
+    <h2>Pengalaman Kerja</h2>
+    <p>Belum memiliki pengalaman kerja formal, namun siap belajar dan bekerja dengan sungguh-sungguh.</p>
+
+    <h2>Keahlian</h2>
+    <ul>
+      <li>Komunikasi yang baik</li>
+      <li>Disiplin dan bertanggung jawab</li>
+      <li>Mampu bekerja dalam tim</li>
+      <li>Cepat belajar</li>
+    </ul>
+  </div>
+
+</body>
+</html>
